@@ -9,7 +9,7 @@ code_lines = [
     "pip install openpyxl",
     "pip install matplotlib",
     "pip install shapely",
-    "pip install matplotlib"
+    "pip install pyarrow"
 ]
 
 # Write the commands to a batch script
@@ -24,7 +24,7 @@ terminal_process = subprocess.Popen(["start", "cmd", "/k", "commands.bat"], shel
 terminal_process.terminate()
 
 # List of Python scripts to run in order
-scripts = ['Cleanup.py', 'Separation.py', 'interpolation.py', 'Minimum.py', 'Measure.py']
+scripts = ['cleanUp.py', 'separation.py', 'interpolation.py', 'minimum.py', 'measure.py']
 
 # Iterate over the scripts and execute them one by one
 for script in scripts:

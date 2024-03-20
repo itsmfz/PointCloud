@@ -5,4 +5,4 @@ pip install scipy
 pip install openpyxl
 pip install matplotlib
 pip install shapely
-pip install matplotlib
+pip install pyarrow
