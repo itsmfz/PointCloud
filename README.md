@@ -1,6 +1,6 @@
 # Project Title
 
-Brief description of the project.
+The idea and the vision for the project was pioneered by Tim.
 
 ## Table of Contents
 
@@ -31,7 +31,18 @@ For this project, you will need to install a couple of software, ["Visual Studio
 
 ## Usage
 
-Show examples or provide instructions on how to use the project.
+Ideally after you fork the repo, this is how it should look for you on your screen when you open the project. 
+![image](https://github.com/itsmfz/PointCloud/assets/95509101/0458ce5c-c676-468b-aa4a-d019c0b617ed)
+
+So, right now we need to drag and drop our "lidar_dataa.csv" file to the left side of the screen onto the folder of the project.
+![Annotation 2024-03-20 094410](https://github.com/itsmfz/PointCloud/assets/95509101/a15d5c93-e440-490f-9080-eee736a1cc7e)
+
+And the last step would be to hit on run over here on the top and the code should provide you with an output similar to this.
+![Annotation 2024-03-20 094552](https://github.com/itsmfz/PointCloud/assets/95509101/c977271a-7161-4aae-9caa-f5c142a693c5)
+
+![image](https://github.com/itsmfz/PointCloud/assets/95509101/6f8e8e8c-b824-4c49-a2e5-0422c3c7c2b5)
+
+ 
 
 ## Contributing
 
