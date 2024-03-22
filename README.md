@@ -26,20 +26,52 @@ List the key features or functionalities of the project.
 Below, I have included pictures to guide you with the installation, and here is a link for more reference: ["Installation Guide"](https://www.youtube.com/watch?v=cUAK4x_7thA)
 
 1. Click on the hyperlink for Visual Studio Code above, and proceed to the website where you need to click on the "Download" button.
-![Annotation 2024-03-20 092018](https://github.com/itsmfz/PointCloud/assets/95509101/c0c38cc6-2bdb-4bae-ab13-4df2423de48d)
+![IMG_0485](https://github.com/itsmfz/PointCloud/assets/95509101/f147748c-3752-4f41-b8e3-cdb9e2ea2b86)
 
-1. Click on the hyperlink for Python above, and proceed to the website where you need to click on the "Download" button.
-![Annotation 2024-03-20 092018](https://github.com/itsmfz/PointCloud/assets/95509101/c0c38cc6-2bdb-4bae-ab13-4df2423de48d)
+2. Click on the hyperlink for Python above, and proceed to the website where you need to click on the "Download" button.
+![IMG_0484](https://github.com/itsmfz/PointCloud/assets/95509101/13a9ec39-0987-4a99-8302-3460a7e220e4)
 
 3. After downloading both the files it should look like this in your downloads folder:
+![IMG_0492](https://github.com/itsmfz/PointCloud/assets/95509101/cfd442a4-b89f-44bf-94fb-8ce771c66fe2)
 
 4. We will go ahead and install python first:
+![unnamed](https://github.com/itsmfz/PointCloud/assets/95509101/c06d7ec9-2f30-4a8c-b0c0-ef350acd79e7)
 
+5. It should look somethingl ike this when it is installing:
+![image5](https://github.com/itsmfz/PointCloud/assets/95509101/52c821be-f18e-4431-a484-4b49804b0135)
 
-5. 
-6. dsfsdf
-7. dsfsf
-8. 
+6.Click on close to finish.
+![image6](https://github.com/itsmfz/PointCloud/assets/95509101/d80e6b3b-8521-49a4-a2a0-5d43d3fc74d4)
+
+7. Now we will install VSC:
+![IMG_0488](https://github.com/itsmfz/PointCloud/assets/95509101/2ebdb28a-aceb-4cba-aeef-da757dbae533)
+
+8. Installation should look something like this: 
+![image8](https://github.com/itsmfz/PointCloud/assets/95509101/8ccb9cdc-4c9a-4085-8a3f-8969f997c42b)
+
+9. Click on close to finish: 
+![IMG_0487](https://github.com/itsmfz/PointCloud/assets/95509101/c42ac642-3ca2-4416-aabb-7fb4f2bb6710)
+
+10: Once you are in click on a custom theme and scroll down click on mark all done and next stage:
+![IMG_0486](https://github.com/itsmfz/PointCloud/assets/95509101/9375ef06-8dab-45d3-a596-ae11685f4a1b)
+
+11. Click on new file:
+![IMG_0489](https://github.com/itsmfz/PointCloud/assets/95509101/562ef753-fa06-44a0-9a26-d3520e5bb666)
+
+12. Type out file name:
+![IMG_0490](https://github.com/itsmfz/PointCloud/assets/95509101/b3e05a26-be42-4eac-91ea-a017ecfc3d9c)
+
+13. Pick location and save:
+![image13](https://github.com/itsmfz/PointCloud/assets/95509101/95597f4a-dacb-4a9c-af54-3a285ff3b40c)
+
+14. Type out hello world and click on extension icon:
+![IMG_0491](https://github.com/itsmfz/PointCloud/assets/95509101/b8560351-b1e8-48d0-9e9c-460064cc9f4a)
+
+15. After that search for python on the bar and install it:
+![IMG_0493](https://github.com/itsmfz/PointCloud/assets/95509101/27b07ee3-739f-4bf0-8de0-3bf530dc100e)
+
+16. Hit run and this should be the output
+![IMG_0494](https://github.com/itsmfz/PointCloud/assets/95509101/314c0240-c07d-4b8f-a176-b5fe9b303648)
 
  
 ## Usage
