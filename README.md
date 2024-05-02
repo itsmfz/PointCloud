@@ -113,11 +113,6 @@ Ideally after you fork the repo, this is how it should look for you on your scre
 10. This is what the output should look like: 
 ![image](https://github.com/itsmfz/PointCloud/assets/95509101/6f8e8e8c-b824-4c49-a2e5-0422c3c7c2b5)
 
- 
-
-## Contributing
-
-Explain how others can contribute to the project, including guidelines for pull requests and code formatting.
 
 ## License
 
